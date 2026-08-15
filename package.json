@@ -1,0 +1,18 @@
+{
+  "name": "cursor-openai-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OpenAI-compatible /v1/chat/completions proxy backed by Cursor SDK + CURSOR_API_KEY",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "@cursor/sdk": "^1.0.4",
+    "express": "^4.21.2"
+  }
+}
